@@ -24,7 +24,45 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    /* border-width: 10px;
+    border-width: 10px;
     border-style: solid;
-    border-color: red; */
+    border-color: red; 
 } */
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+a {
+    display: block;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-left: 220px;
+    width: calc(100% - 220px)
+}
+
+.title {
+    font-size: 70px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 30px;
+    text-align: center;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100%;
+    background-color: red;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
