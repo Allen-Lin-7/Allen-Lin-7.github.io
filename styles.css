@@ -1,12 +1,18 @@
-table {
-    width: 100%;
-}
-
-tr {
-    width: 100%;
-}
-
-td {
+.title {
+    font-size: 70px;
     text-align: center;
-    vertical-align: middle;
+}
+
+.subtitle {
+    font-size: 30px;
+    text-align: center;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-width: 10px;
+    border-style: solid;
+    border-color: red;
 }
